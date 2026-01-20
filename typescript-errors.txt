@@ -1,0 +1,10 @@
+﻿src/components/ui/calendar.tsx(45,20): error TS6133: '_props' is declared but its value is never read.
+src/components/ui/calendar.tsx(46,21): error TS6133: '_props' is declared but its value is never read.
+src/pages/dashboard/Feed.tsx(452,47): error TS2304: Cannot find name 't'.
+src/pages/dashboard/Feed.tsx(472,45): error TS2304: Cannot find name 't'.
+src/pages/dashboard/Feed.tsx(477,16): error TS2304: Cannot find name 't'.
+src/pages/dashboard/Feed.tsx(481,16): error TS2304: Cannot find name 't'.
+src/pages/dashboard/Feed.tsx(741,18): error TS2304: Cannot find name 't'.
+src/pages/dashboard/Feed.tsx(778,18): error TS2304: Cannot find name 't'.
+src/pages/dashboard/Leaderboard.tsx(72,49): error TS2304: Cannot find name 't'.
+src/pages/dashboard/Leaderboard.tsx(89,47): error TS2304: Cannot find name 't'.

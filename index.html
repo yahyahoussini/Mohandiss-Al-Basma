@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Content Security Policy for enhanced XSS protection -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; 
+               script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.supabase.co https://*.supabase.co; 
+               connect-src 'self' https://*.supabase.co wss://*.supabase.co https://api.supabase.co; 
+               img-src 'self' data: https: blob:; 
+               style-src 'self' 'unsafe-inline'; 
+               font-src 'self' data:; 
+               frame-src 'none'; 
+               object-src 'none'; 
+               base-uri 'self';" />
+
+  <title>Mohandiss Al Basma - Plateforme de Gestion</title>
+  <meta name="description"
+    content="Plateforme de gestion du club Mohandiss Al Basma - FST Béni Mellal. Gestion des membres, missions, points et événements." />
+  <meta name="author" content="Mohandiss Al Basma" />
+  <meta name="keywords" content="Mohandiss Al Basma, FST Béni Mellal, club étudiant, bénévolat, humanitaire" />
+
+  <meta property="og:title" content="Mohandiss Al Basma - Plateforme de Gestion" />
+  <meta property="og:description" content="Plateforme de gestion du club Mohandiss Al Basma" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/logo.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mohandiss Al Basma" />
+  <meta name="twitter:description" content="Plateforme de gestion du club" />
+  <link rel="icon" type="image/png" href="/logo.png" />
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
